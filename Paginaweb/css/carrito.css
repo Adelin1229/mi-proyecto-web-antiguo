@@ -1,0 +1,102 @@
+body{
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #f4f4f4;
+}
+
+header{
+background-color: #0d1b2a;
+color: white;
+text-align: center;
+padding: 20px;
+}
+
+main{
+width: 90%;
+max-width: 1000px;
+margin: 30px auto;
+}
+
+h2{
+text-align: center;
+margin-bottom: 20px;
+}
+
+#contador-box{
+text-align: center;
+margin-bottom: 20px;
+}
+
+.course-card.producto{
+background: white;
+padding: 20px;
+margin-bottom: 20px;
+border-radius: 10px;
+box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+text-align: center;
+}
+
+.extra-info{
+font-weight: bold;
+color: #555;
+}
+
+.price{
+color: #27ae60;
+font-size: 24px;
+}
+
+.botones{
+margin-top: 15px;
+display: flex;
+justify-content: center;
+gap: 10px;
+flex-wrap: wrap;
+}
+
+.btn-comprar,
+.btn-volver,
+.btn-vaciar,
+.btn-eliminar,
+.btn-cantidad{
+border: none;
+padding: 10px 16px;
+border-radius: 6px;
+cursor: pointer;
+font-size: 15px;
+text-decoration: none;
+display: inline-block;
+}
+
+.btn-comprar{
+background-color: #2ecc71;
+color: white;
+}
+
+.btn-volver{
+background-color: #3498db;
+color: white;
+}
+
+.btn-vaciar{
+background-color: #c0392b;
+color: white;
+}
+
+.btn-eliminar{
+background-color: #e74c3c;
+color: white;
+}
+
+.btn-cantidad{
+background-color: #f39c12;
+color: white;
+}
+
+.acciones-carrito{
+display: flex;
+justify-content: center;
+gap: 15px;
+margin-top: 20px;
+flex-wrap: wrap;
+}

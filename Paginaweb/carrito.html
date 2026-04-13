@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Carrito</title>
+<link rel="stylesheet" href="css/carrito.css">
+</head>
+
+<body>
+
+<header>
+<h1>TechWorld</h1>
+</header>
+
+<main>
+
+<h2>Mi Carrito</h2>
+
+<div id="contador-box">
+<h3>Productos en el carrito: <span id="contador-carrito">0</span></h3>
+</div>
+
+<div id="contenido-carrito"></div>
+
+<div class="acciones-carrito">
+<a href="index.html" class="btn-volver">← Seguir comprando</a>
+<button class="btn-vaciar" onclick="vaciarCarrito()">Vaciar carrito</button>
+</div>
+
+</main>
+
+<script>
+function cargarCarrito(){
+let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+let contenido = document.getElementById("contenido-carrito");
+let contador = document.getElementById("contador-carrito");
+
+contador.innerText = carrito.reduce((acc, item) => acc + item.cantidad, 0);
+
+if(carrito.length === 0){
+contenido.innerHTML = `
+<div class="course-card producto">
+<h2>Carrito vacío</h2>
+<p>No has agregado productos todavía.</p>
+</div>
+`;
+return;
+}
+
+let html = "";
+let total = 0;
+
+carrito.forEach((producto, index) => {
+let subtotal = producto.precio * producto.cantidad;
+total += subtotal;
+
+html += `
+<div class="course-card producto">
+
+<h2>${producto.nombre}</h2>
+
+<p>Precio: $${producto.precio}</p>
+
+<p class="extra-info">
+Cantidad: ${producto.cantidad}
+</p>
+
+<p>
+Subtotal: $${subtotal}
+</p>
+
+<div class="botones">
+<button class="btn-cantidad" onclick="disminuirCantidad(${index})">-</button>
+<button class="btn-cantidad" onclick="aumentarCantidad(${index})">+</button>
+<button class="btn-eliminar" onclick="eliminarProducto(${index})">Eliminar</button>
+</div>
+
+</div>
+`;
+});
+
+html += `
+<div class="course-card producto">
+<h2>Total del carrito</h2>
+<h3 class="price">$${total}</h3>
+
+<div class="botones">
+<button class="btn-comprar" onclick="comprarAhora()">Comprar</button>
+</div>
+</div>
+`;
+
+contenido.innerHTML = html;
+}
+
+function aumentarCantidad(index){
+let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+carrito[index].cantidad += 1;
+localStorage.setItem("carrito", JSON.stringify(carrito));
+cargarCarrito();
+}
+
+function disminuirCantidad(index){
+let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+
+if(carrito[index].cantidad > 1){
+carrito[index].cantidad -= 1;
+}else{
+carrito.splice(index, 1);
+}
+
+localStorage.setItem("carrito", JSON.stringify(carrito));
+cargarCarrito();
+}
+
+function eliminarProducto(index){
+let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+carrito.splice(index, 1);
+localStorage.setItem("carrito", JSON.stringify(carrito));
+cargarCarrito();
+}
+
+function vaciarCarrito(){
+localStorage.removeItem("carrito");
+cargarCarrito();
+}
+
+function comprarAhora(){
+let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+
+if(carrito.length === 0){
+alert("Tu carrito está vacío.");
+return;
+}
+
+alert("Compra realizada con éxito.");
+localStorage.removeItem("carrito");
+cargarCarrito();
+}
+
+cargarCarrito();
+</script>
+
+</body>
+</html>

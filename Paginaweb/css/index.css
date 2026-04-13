@@ -1,0 +1,99 @@
+/* HERO - SECCIÓN PRINCIPAL */
+
+.hero{
+background:
+linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+url("imgs/tecnologiaimg.jpg") center/cover no-repeat;
+
+height:420px;
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h2{
+font-size:42px;
+margin-bottom:15px;
+}
+
+.hero p{
+max-width:650px;
+font-size:18px;
+margin-bottom:20px;
+}
+
+/* BOTÓN HERO */
+
+.hero .btn{
+background:#0077b6;
+padding:12px 25px;
+border-radius:6px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:0.3s;
+}
+
+.hero .btn:hover{
+background:#005f8f;
+}
+
+/* SECCIONES DE INFORMACIÓN */
+
+.info-section{
+background:white;
+padding:40px;
+margin:40px auto;
+max-width:900px;
+border-radius:10px;
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+text-align:center;
+}
+
+.info-section h2{
+margin-bottom:15px;
+font-size:28px;
+color:#0d1b2a;
+}
+
+.info-section p{
+color:#555;
+line-height:1.6;
+}
+
+/* VALORES */
+
+.valores ul{
+list-style:none;
+padding:0;
+}
+
+.valores li{
+margin:8px 0;
+font-size:16px;
+color:#444;
+}
+
+/* FOOTER AJUSTE */
+
+footer{
+margin-top:50px;
+}
+body{
+background:#f4f6f9;
+}
+.info-section{
+transition:0.3s;
+}
+
+.info-section:hover{
+transform:translateY(-5px);
+box-shadow:0 8px 20px rgba(0,0,0,0.12);
+}
+

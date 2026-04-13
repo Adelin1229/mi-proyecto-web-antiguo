@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Componentes</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header>
+<h1>TechWorld</h1>
+</header>
+
+<a href="carrito.html" class="carrito-icono">
+🛒 <span id="contador-carrito">0</span>
+</a>
+
+<main>
+
+<h2>Componentes</h2>
+
+<!-- Tarjeta gráfica -->
+<div class="course-card producto">
+
+<img src="css/imgs/grafica.jpg">
+
+<h2>Tarjeta Gráfica RTX 5080</h2>
+
+<p>Tarjeta gráfica de alto rendimiento.</p>
+
+<p class="extra-info">
+NVIDIA RTX 5080, 16GB GDDR7X.
+</p>
+
+<p>
+Ideal para gaming avanzado, edición de video y modelado 3D.
+Literalmente puede con todo.
+</p>
+
+<p>
+Lo ultra PRO papa.
+</p>
+
+<h3 class="price">$1644</h3>
+
+<div class="botones">
+<button onclick="agregarCarrito('Tarjeta Gráfica RTX 5080',1644,'css/imgs/grafica.jpg')" class="btn-carrito">
+Agregar al carrito
+</button>
+
+<button onclick="agregarCarrito('Tarjeta Gráfica RTX 5080',1644,'css/imgs/grafica.jpg')" class="btn-comprar">
+Comprar
+</button>
+</div>
+
+</div>
+
+<!-- Memoria RAM -->
+<div class="course-card producto">
+
+<img src="css/imgs/ram.jpg">
+
+<h2>Memoria RAM DDR5 32GB</h2>
+
+<p>Memoria RAM de alto rendimiento.</p>
+
+<p class="extra-info">
+32GB DDR5, 6400MHz.
+</p>
+
+<p>
+Perfecta para multitarea, gaming y software profesional.
+</p>
+
+<h3 class="price">$367</h3>
+
+<div class="botones">
+<button onclick="agregarCarrito('Memoria RAM DDR5 32GB',367,'css/imgs/ram.jpg')" class="btn-carrito">
+Agregar al carrito
+</button>
+
+<button onclick="agregarCarrito('Memoria RAM DDR5 32GB',367,'css/imgs/ram.jpg')" class="btn-comprar">
+Comprar
+</button>
+</div>
+
+</div>
+
+<!-- Procesador -->
+<div class="course-card producto">
+
+<img src="css/imgs/procesador.jpg">
+
+<h2>Intel Core i9 13900K</h2>
+
+<p>Procesador de última generación.</p>
+
+<p class="extra-info">
+Intel Core i9 13900K, 24 núcleos.
+</p>
+
+<p>
+Procesador ideal para gaming extremo, edición y desarrollo.
+</p>
+
+<h3 class="price">$620</h3>
+
+<div class="botones">
+<button onclick="agregarCarrito('Intel Core i9 13900K',620,'css/imgs/procesador.jpg')" class="btn-carrito">
+Agregar al carrito
+</button>
+
+<button onclick="agregarCarrito('Intel Core i9 13900K',620,'css/imgs/procesador.jpg')" class="btn-comprar">
+Comprar
+</button>
+</div>
+
+</div>
+
+<!-- Disipador -->
+<div class="course-card producto">
+
+<img src="css/imgs/disipador.jpg">
+
+<h2>Disipador Líquido 360mm RGB</h2>
+
+<p>Sistema de enfriamiento para CPU.</p>
+
+<p class="extra-info">
+Refrigeración líquida 360mm RGB.
+</p>
+
+<p>
+Mantiene tu procesador a temperaturas óptimas incluso bajo carga extrema.
+</p>
+
+<h3 class="price">$180</h3>
+
+<div class="botones">
+<button onclick="agregarCarrito('Disipador Líquido 360mm RGB',180,'css/imgs/disipador.jpg')" class="btn-carrito">
+Agregar al carrito
+</button>
+
+<button onclick="agregarCarrito('Disipador Líquido 360mm RGB',180,'css/imgs/disipador.jpg')" class="btn-comprar">
+Comprar
+</button>
+</div>
+
+</div>
+
+<!-- Placa base -->
+<div class="course-card producto">
+
+<img src="css/imgs/placa-base.jpg">
+
+<h2>Placa Base Z790</h2>
+
+<p>Placa base para alto rendimiento.</p>
+
+<p class="extra-info">
+Chipset Z790, soporte DDR5.
+</p>
+
+<p>
+Base perfecta para construir una computadora potente y moderna.
+</p>
+
+<h3 class="price">$140</h3>
+
+<div class="botones">
+<button onclick="agregarCarrito('Placa Base Z790',140,'css/imgs/placa-base.jpg')" class="btn-carrito">
+Agregar al carrito
+</button>
+
+<button onclick="agregarCarrito('Placa Base Z790',140,'css/imgs/placa-base.jpg')" class="btn-comprar">
+Comprar
+</button>
+</div>
+
+</div>
+
+<!-- Gabinete -->
+<div class="course-card producto">
+
+<img src="css/imgs/gabinete.jpg">
+
+<h2>Gabinete Gamer RGB</h2>
+
+<p>Gabinete gamer con ventilación avanzada.</p>
+
+<p class="extra-info">
+Panel de vidrio templado, 4 ventiladores RGB.
+</p>
+
+<p>
+Diseño moderno con excelente flujo de aire para componentes potentes.
+</p>
+
+<h3 class="price">$150</h3>
+
+<div class="botones">
+<button onclick="agregarCarrito('Gabinete Gamer RGB',150,'css/imgs/gabinete.jpg')" class="btn-carrito">
+Agregar al carrito
+</button>
+
+<button onclick="agregarCarrito('Gabinete Gamer RGB',150,'css/imgs/gabinete.jpg')" class="btn-comprar">
+Comprar
+</button>
+</div>
+
+</div>
+
+<!-- Fuente de poder -->
+<div class="course-card producto">
+
+<img src="css/imgs/fuente.jpg">
+
+<h2>Fuente de Poder 850W</h2>
+
+<p>Fuente de poder certificada.</p>
+
+<p class="extra-info">
+850W 80+ Gold.
+</p>
+
+<p>
+Proporciona energía estable y segura para todos los componentes.
+</p>
+
+<h3 class="price">$170</h3>
+
+<div class="botones">
+<button onclick="agregarCarrito('Fuente de Poder 850W',170,'css/imgs/fuente.jpg')" class="btn-carrito">
+Agregar al carrito
+</button>
+
+<button onclick="agregarCarrito('Fuente de Poder 850W',170,'css/imgs/fuente.jpg')" class="btn-comprar">
+Comprar
+</button>
+</div>
+
+</div>
+
+<!-- SSD -->
+<div class="course-card producto">
+
+<img src="css/imgs/ssd.jpg">
+
+<h2>SSD NVMe 4TB PCIe 4.0</h2>
+
+<p>Unidad SSD de alta velocidad.</p>
+
+<p class="extra-info">
+4TB NVMe PCIe 4.0.
+</p>
+
+<p>
+Almacenamiento ultrarrápido para mejorar el rendimiento del sistema.
+</p>
+
+<p>
+M.2 2280 NVMe SSD 4TB PCIe Gen4 interno de hasta 7300 MB/s,
+caché SLC y HMB, PS5/PC/portátil, diseñado para jugadores, editores de video.
+</p>
+
+<p>
+Vas a volar con ese SSD.
+</p>
+
+<h3 class="price">$470</h3>
+
+<div class="botones">
+<button onclick="agregarCarrito('SSD NVMe 4TB PCIe 4.0',470,'css/imgs/ssd.jpg')" class="btn-carrito">
+Agregar al carrito
+</button>
+
+<button onclick="agregarCarrito('SSD NVMe 4TB PCIe 4.0',470,'css/imgs/ssd.jpg')" class="btn-comprar">
+Comprar
+</button>
+</div>
+
+</div>
+
+<a href="index.html" class="btn-volver">← Volver</a>
+
+</main>
+
+<script>
+function actualizarContador() {
+  let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+  document.getElementById("contador-carrito").textContent = carrito.length;
+}
+
+function agregarCarrito(nombre, precio, imagen) {
+  let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+
+  let producto = {
+    nombre: nombre,
+    precio: precio,
+    imagen: imagen
+  };
+
+  carrito.push(producto);
+
+  localStorage.setItem("carrito", JSON.stringify(carrito));
+
+  actualizarContador();
+
+  alert("Producto agregado al carrito 🛒");
+}
+
+actualizarContador();
+</script>
+
+</body>
+</html>
